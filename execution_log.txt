@@ -1,0 +1,20 @@
+--- src/joint_distribution.py ---
+--- src/markov_chain.py ---
+Mean meeting time: 1.6731 (theory: 1.6667)
+Stationary distribution: [0.83333333 0.16666667]
+Meeting-state distribution: [0.8354 0.1646]
+Fixed-time marginals (20 steps): (array([0.8339, 0.1661]), array([0.8339, 0.1661]))
+--- src/optimal_coupling.py ---
+Theoretical TV Distance: 0.4000
+Empirical P(X != Y): 0.3952
+--- src/total_variation.py ---
+Calculated Total Variation Distance: 0.400000
+test_boundary_cases (test_coupling.CouplingTests.test_boundary_cases) ... ok
+test_marginals_and_mismatch (test_coupling.CouplingTests.test_marginals_and_mismatch) ... ok
+test_markov (test_coupling.CouplingTests.test_markov) ... ok
+test_tvd (test_coupling.CouplingTests.test_tvd) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.014s
+
+OK
